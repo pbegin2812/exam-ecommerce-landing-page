@@ -1,0 +1,124 @@
+@import url("https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@100..900&family=League+Spartan:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Share+Tech&display=swap");
+
+.logo {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	gap: 9px;
+	font-family: "Kumbh Sans", sans-serif;
+}
+
+.portal {
+	height: 75px;
+}
+
+.principalimage {
+	height: 500px;
+	border-radius: 15px;
+	padding: 4px;
+}
+
+.littleimg {
+	height: 108px;
+	border-radius: 10px;
+	padding: 5px;
+}
+
+.littleimg:hover {
+	opacity: 0.5;
+	border: solid #ff7e1b;
+}
+
+.blockimage {
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	justify-content: center;
+}
+
+.quantity {
+	font-family: "Kumbh Sans", sans-serif;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	gap: 65px;
+	background-color: #f6f8fd;
+	width: 25%;
+	padding: 15px;
+	border-radius: 15px;
+}
+
+.less:hover {
+	opacity: 0.5;
+}
+
+.cart {
+	font-family: "Kumbh Sans", sans-serif;
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	gap: 10px;
+	background-color: #ff7e1b;
+	width: 45%;
+	padding: 15px;
+	border-radius: 15px;
+}
+
+.cart:hover {
+	background-color: #ffab6a;
+}
+
+.command {
+	display: flex;
+	flex-direction: row;
+	gap: 12px;
+}
+
+.blocktext {
+	display: flex;
+	flex-direction: column;
+	font-family: "Kumbh Sans", sans-serif;
+}
+
+.name {
+	color: #69707d;
+}
+
+.description {
+	color: #69707d;
+}
+
+.nottheprice {
+	color: #69707d;
+}
+
+.reduction {
+	background-color: #1d2026;
+	color: #ffffff;
+	width: max-content;
+	padding: 10px;
+	border-radius: 5px;
+}
+
+.blockprice {
+	display: flex;
+	flex-direction: row;
+	gap: 13px;
+}
+
+.page {
+	display: flex;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	gap: 25px;
+}
+
+.column {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
